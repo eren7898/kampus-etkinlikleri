@@ -1,6 +1,5 @@
-export const events = [
+export const seedEvents = [
   {
-    id: "event-1",
     title: "Yapay Zeka ve Büyük Dil Modelleri Semineri",
     category: "Seminer",
     capacity: 150,
@@ -10,7 +9,6 @@ export const events = [
     description: "Modern yapay zeka teknolojileri, derin öğrenme temelleri ve üretken yapay zeka modellerinin kampüs ve endüstrideki uygulamalarının inceleneceği kapsamlı seminer.",
   },
   {
-    id: "event-2",
     title: "React ve Modern Web Geliştirme Atölyesi",
     category: "Atölye",
     capacity: 40,
@@ -20,7 +18,6 @@ export const events = [
     description: "TypeScript, modern React kancaları (hooks) ve performans optimizasyon tekniklerini uygulamalı olarak öğreneceğiniz interaktif kodlama atölyesi. Katılımcıların kendi dizüstü bilgisayarlarını getirmesi rica olunur.",
   },
   {
-    id: "event-3",
     title: "Girişimcilik ve Start-up Ekosistemi Söyleşisi",
     category: "Söyleşi",
     capacity: 200,
@@ -30,7 +27,6 @@ export const events = [
     description: "Başarılı teknoloji girişimcileri ve melek yatırımcılar ile kampüs girişimciliği, fonlama süreçleri ve fikir doğrulama üzerine ilham verici bir sohbet.",
   },
   {
-    id: "event-4",
     title: "Kampüs İnovasyon Hackathonu 2026",
     category: "Yarışma",
     capacity: 100,
@@ -40,7 +36,6 @@ export const events = [
     description: "24 saat sürecek maratonda kampüs yaşamını kolaylaştıracak yazılım ve donanım projeleri yarışıyor. Büyük ödüller ve staj imkanları katılımcıları bekliyor.",
   },
   {
-    id: "event-5",
     title: "Siber Güvenlik Temelleri ve Kariyer Yolları",
     category: "Seminer",
     capacity: 120,
@@ -50,7 +45,6 @@ export const events = [
     description: "Ağ güvenliği, etik hackerlık, pentest yöntemleri ve siber güvenlik sektöründe kariyer basamakları üzerine uzman konuklarla gerçekleştirilecek seminer.",
   },
   {
-    id: "event-6",
     title: "UI/UX Tasarım ve Kullanıcı Deneyimi Sprinti",
     category: "Atölye",
     capacity: 35,
